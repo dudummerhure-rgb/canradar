@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generated": "2026-11-28T10:09:58Z",
+  "generated": "2026-11-28T18:49:52Z",
   "stand": "2026-11-28",
   "regions": [
     {
@@ -170,6 +170,20 @@
       "was": 1.49,
       "until": "2026-11-28",
       "note": "Vergleichspreis"
+    },
+    {
+      "s": "marktkauf",
+      "b": "monster",
+      "ml": 500,
+      "n": 1,
+      "price": 0.79,
+      "was": 1.59,
+      "until": "2026-11-28",
+      "note": "Vergleichspreis",
+      "sh": "Marktkauf Hamburg",
+      "r": [
+        "hamburg"
+      ]
     },
     {
       "s": "marktkauf",
