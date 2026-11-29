@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generated": "2026-11-29T17:40:11Z",
-  "stand": "2026-11-29",
+  "generated": "2026-11-29T23:58:17Z",
+  "stand": "2026-11-30",
   "regions": [
     {
       "id": "koeln",
@@ -118,16 +118,110 @@
   ],
   "deals": [
     {
-      "s": "penny",
+      "s": "edeka",
       "b": "redbull",
       "ml": 250,
       "n": 1,
       "price": 0.89,
       "was": 1.49,
-      "until": "2026-11-29",
+      "until": "2026-12-05",
+      "sh": "EDEKA Berlin",
       "r": [
-        "essen"
+        "berlin"
       ]
+    },
+    {
+      "s": "edeka",
+      "b": "redbull",
+      "ml": 250,
+      "n": 1,
+      "price": 0.99,
+      "was": 1.49,
+      "until": "2026-12-05"
+    },
+    {
+      "s": "edeka",
+      "b": "redbull",
+      "ml": 330,
+      "n": 1,
+      "price": 0.99,
+      "was": 1.49,
+      "until": "2026-12-05",
+      "sh": "EDEKA München",
+      "r": [
+        "muenchen"
+      ]
+    },
+    {
+      "s": "lidl",
+      "b": "redbull",
+      "ml": 250,
+      "n": 6,
+      "price": 5.29,
+      "was": 7.45,
+      "until": "2026-12-05"
+    },
+    {
+      "s": "marktkauf",
+      "b": "redbull",
+      "ml": 250,
+      "n": 1,
+      "price": 0.99,
+      "was": 1.49,
+      "until": "2026-12-05",
+      "note": "Vergleichspreis",
+      "sh": "Marktkauf Dortmund",
+      "r": [
+        "dortmund"
+      ]
+    },
+    {
+      "s": "marktkauf",
+      "b": "redbull",
+      "ml": 250,
+      "n": 1,
+      "price": 0.99,
+      "was": 1.49,
+      "until": "2026-12-05",
+      "sh": "Marktkauf Köln",
+      "r": [
+        "duesseldorf",
+        "hamburg",
+        "koeln",
+        "leipzig",
+        "nuernberg",
+        "stuttgart"
+      ]
+    },
+    {
+      "s": "netto",
+      "b": "redbull",
+      "ml": 355,
+      "n": 1,
+      "price": 1.39,
+      "was": 2.12,
+      "until": "2026-12-05",
+      "note": "Vergleichspreis"
+    },
+    {
+      "s": "penny",
+      "b": "monster",
+      "ml": 500,
+      "n": 10,
+      "price": 8.89,
+      "was": 15.9,
+      "until": "2026-12-06",
+      "note": "Vergleichspreis"
+    },
+    {
+      "s": "rewe",
+      "b": "redbull",
+      "ml": 250,
+      "n": 1,
+      "price": 0.99,
+      "was": 1.49,
+      "until": "2026-12-05",
+      "note": "Vergleichspreis"
     }
   ],
   "empty": {}
