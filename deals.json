@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generated": "2026-11-28T18:49:52Z",
-  "stand": "2026-11-28",
+  "generated": "2026-11-29T00:26:15Z",
+  "stand": "2026-11-29",
   "regions": [
     {
       "id": "koeln",
@@ -122,95 +122,15 @@
       "b": "monster",
       "ml": 500,
       "n": 1,
-      "price": 0.79,
-      "was": 1.59,
-      "until": "2026-11-28",
-      "sh": "EDEKA Hamburg",
-      "r": [
-        "hamburg"
-      ]
-    },
-    {
-      "s": "edeka",
-      "b": "monster",
-      "ml": 500,
-      "n": 1,
-      "price": 0.89,
-      "was": 1.59,
-      "until": "2026-11-28",
-      "sh": "EDEKA München",
-      "r": [
-        "muenchen"
-      ]
-    },
-    {
-      "s": "edeka",
-      "b": "monster",
-      "ml": 500,
-      "n": 1,
       "price": 0.99,
       "was": 1.59,
-      "until": "2026-11-28",
-      "sh": "E center Köln",
+      "until": "2026-11-29",
+      "sh": "EDEKA Bonn",
       "r": [
         "aachen",
         "bonn",
         "dortmund",
-        "duesseldorf",
-        "frankfurt",
-        "koeln"
-      ]
-    },
-    {
-      "s": "kaufland",
-      "b": "redbull",
-      "ml": 250,
-      "n": 1,
-      "price": 0.85,
-      "was": 1.49,
-      "until": "2026-11-28",
-      "note": "Vergleichspreis"
-    },
-    {
-      "s": "marktkauf",
-      "b": "monster",
-      "ml": 500,
-      "n": 1,
-      "price": 0.79,
-      "was": 1.59,
-      "until": "2026-11-28",
-      "note": "Vergleichspreis",
-      "sh": "Marktkauf Hamburg",
-      "r": [
-        "hamburg"
-      ]
-    },
-    {
-      "s": "marktkauf",
-      "b": "monster",
-      "ml": 500,
-      "n": 1,
-      "price": 0.99,
-      "was": 1.59,
-      "until": "2026-11-28",
-      "note": "Vergleichspreis",
-      "sh": "Marktkauf Nürnberg",
-      "r": [
-        "leipzig",
-        "nuernberg"
-      ]
-    },
-    {
-      "s": "marktkauf",
-      "b": "monster",
-      "ml": 500,
-      "n": 1,
-      "price": 0.99,
-      "was": 1.59,
-      "until": "2026-11-28",
-      "sh": "Marktkauf Stuttgart",
-      "r": [
-        "stuttgart"
+        "duesseldorf"
       ]
     },
     {
@@ -221,16 +141,6 @@
       "price": 0.89,
       "was": 1.49,
       "until": "2026-11-29"
-    },
-    {
-      "s": "rewe",
-      "b": "monster",
-      "ml": 500,
-      "n": 1,
-      "price": 0.99,
-      "was": 1.59,
-      "until": "2026-11-28",
-      "note": "Vergleichspreis"
     }
   ],
   "empty": {}
