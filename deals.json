@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generated": "2026-12-04T16:52:43Z",
-  "stand": "2026-12-04",
+  "generated": "2026-12-04T23:47:36Z",
+  "stand": "2026-12-05",
   "regions": [
     {
       "id": "koeln",
@@ -189,6 +189,21 @@
       "was": 2.12,
       "until": "2026-12-05",
       "note": "Vergleichspreis"
+    },
+    {
+      "s": "netto",
+      "b": "redbull",
+      "ml": 355,
+      "n": 1,
+      "price": 1.39,
+      "was": 1.99,
+      "until": "2026-12-05",
+      "sh": "Netto Marken-Discount Düsseldorf",
+      "r": [
+        "berlin",
+        "dortmund",
+        "duesseldorf"
+      ]
     },
     {
       "s": "penny",
