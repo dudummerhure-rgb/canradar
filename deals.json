@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generated": "2026-12-03T11:16:35Z",
-  "stand": "2026-12-03",
+  "generated": "2026-12-04T07:45:49Z",
+  "stand": "2026-12-04",
   "regions": [
     {
       "id": "koeln",
@@ -202,6 +202,15 @@
       "was": 2.12,
       "until": "2026-12-05",
       "note": "Vergleichspreis"
+    },
+    {
+      "s": "penny",
+      "b": "monster",
+      "ml": 500,
+      "n": 1,
+      "price": 0.88,
+      "was": 1.59,
+      "until": "2026-12-06"
     },
     {
       "s": "penny",
