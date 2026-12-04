@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generated": "2026-12-04T07:45:49Z",
+  "generated": "2026-12-04T16:52:43Z",
   "stand": "2026-12-04",
   "regions": [
     {
@@ -169,22 +169,9 @@
       "price": 0.99,
       "was": 1.49,
       "until": "2026-12-05",
-      "note": "Vergleichspreis",
-      "sh": "Marktkauf Dortmund",
-      "r": [
-        "dortmund"
-      ]
-    },
-    {
-      "s": "marktkauf",
-      "b": "redbull",
-      "ml": 250,
-      "n": 1,
-      "price": 0.99,
-      "was": 1.49,
-      "until": "2026-12-05",
       "sh": "Marktkauf Köln",
       "r": [
+        "dortmund",
         "duesseldorf",
         "hamburg",
         "koeln",
