@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generated": "2026-12-05T17:02:28Z",
-  "stand": "2026-12-05",
+  "generated": "2026-12-05T23:02:33Z",
+  "stand": "2026-12-06",
   "regions": [
     {
       "id": "koeln",
@@ -122,70 +122,13 @@
       "b": "redbull",
       "ml": 250,
       "n": 1,
-      "price": 0.89,
-      "was": 1.49,
-      "until": "2026-12-05",
-      "sh": "EDEKA Berlin",
-      "r": [
-        "berlin"
-      ]
-    },
-    {
-      "s": "edeka",
-      "b": "redbull",
-      "ml": 250,
-      "n": 1,
       "price": 0.99,
       "was": 1.49,
-      "until": "2026-12-05"
-    },
-    {
-      "s": "edeka",
-      "b": "redbull",
-      "ml": 330,
-      "n": 1,
-      "price": 0.99,
-      "was": 1.49,
-      "until": "2026-12-05",
-      "sh": "EDEKA München",
+      "until": "2026-12-12",
+      "sh": "EDEKA Köln",
       "r": [
-        "muenchen"
-      ]
-    },
-    {
-      "s": "lidl",
-      "b": "redbull",
-      "ml": 250,
-      "n": 6,
-      "price": 5.29,
-      "was": 7.45,
-      "until": "2026-12-05"
-    },
-    {
-      "s": "marktkauf",
-      "b": "redbull",
-      "ml": 250,
-      "n": 1,
-      "price": 0.99,
-      "was": 1.49,
-      "until": "2026-12-05",
-      "note": "Vergleichspreis",
-      "sh": "Marktkauf Dortmund",
-      "r": [
-        "dortmund"
-      ]
-    },
-    {
-      "s": "marktkauf",
-      "b": "redbull",
-      "ml": 250,
-      "n": 1,
-      "price": 0.99,
-      "was": 1.49,
-      "until": "2026-12-05",
-      "sh": "Marktkauf Köln",
-      "r": [
-        "duesseldorf",
+        "dortmund",
+        "frankfurt",
         "hamburg",
         "koeln",
         "leipzig",
@@ -194,28 +137,16 @@
       ]
     },
     {
-      "s": "netto",
+      "s": "edeka",
       "b": "redbull",
-      "ml": 355,
+      "ml": 330,
       "n": 1,
-      "price": 1.39,
-      "was": 2.12,
-      "until": "2026-12-05",
-      "note": "Vergleichspreis"
-    },
-    {
-      "s": "netto",
-      "b": "redbull",
-      "ml": 355,
-      "n": 1,
-      "price": 1.39,
-      "was": 1.99,
-      "until": "2026-12-05",
-      "sh": "Netto Marken-Discount Düsseldorf",
+      "price": 0.99,
+      "was": 1.49,
+      "until": "2026-12-12",
+      "sh": "EDEKA München",
       "r": [
-        "berlin",
-        "dortmund",
-        "duesseldorf"
+        "muenchen"
       ]
     },
     {
@@ -235,27 +166,6 @@
       "price": 8.89,
       "was": 15.9,
       "until": "2026-12-06",
-      "note": "Vergleichspreis",
-      "sh": "Penny Köln",
-      "r": [
-        "aachen",
-        "bonn",
-        "bremen",
-        "essen",
-        "frankfurt",
-        "hannover",
-        "koeln",
-        "stuttgart"
-      ]
-    },
-    {
-      "s": "rewe",
-      "b": "redbull",
-      "ml": 250,
-      "n": 1,
-      "price": 0.99,
-      "was": 1.49,
-      "until": "2026-12-05",
       "note": "Vergleichspreis"
     }
   ],
