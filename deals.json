@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generated": "2026-12-06T03:50:00Z",
+  "generated": "2026-12-06T13:12:58Z",
   "stand": "2026-12-06",
   "regions": [
     {
@@ -140,20 +140,6 @@
       "note": "Vergleichspreis",
       "r": [
         "essen"
-      ]
-    },
-    {
-      "s": "rewe",
-      "b": "redbull",
-      "ml": 250,
-      "n": 1,
-      "price": 0.99,
-      "was": 1.49,
-      "until": "2026-12-20",
-      "note": "Vergleichspreis",
-      "sh": "REWE Aachen",
-      "r": [
-        "aachen"
       ]
     }
   ],
