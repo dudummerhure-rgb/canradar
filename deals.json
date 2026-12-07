@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generated": "2026-12-06T21:46:42Z",
-  "stand": "2026-12-06",
+  "generated": "2026-12-07T03:17:36Z",
+  "stand": "2026-12-07",
   "regions": [
     {
       "id": "koeln",
@@ -118,28 +118,97 @@
   ],
   "deals": [
     {
+      "s": "edeka",
+      "b": "monster",
+      "ml": 500,
+      "n": 1,
+      "price": 0.95,
+      "was": 1.59,
+      "until": "2026-12-12",
+      "sh": "E center Köln",
+      "r": [
+        "aachen",
+        "dortmund",
+        "duesseldorf",
+        "koeln"
+      ]
+    },
+    {
+      "s": "kaufland",
+      "b": "monster",
+      "ml": 500,
+      "n": 1,
+      "price": 0.88,
+      "was": 1.59,
+      "until": "2026-12-12"
+    },
+    {
+      "s": "lidl",
+      "b": "monster",
+      "ml": 500,
+      "n": 1,
+      "price": 0.75,
+      "was": 1.59,
+      "until": "2026-12-12"
+    },
+    {
+      "s": "marktkauf",
+      "b": "monster",
+      "ml": 500,
+      "n": 1,
+      "price": 0.95,
+      "was": 1.59,
+      "until": "2026-12-12",
+      "sh": "Marktkauf Düsseldorf",
+      "r": [
+        "dortmund",
+        "duesseldorf"
+      ]
+    },
+    {
+      "s": "netto",
+      "b": "monster",
+      "ml": 500,
+      "n": 1,
+      "price": 0.99,
+      "was": 1.59,
+      "until": "2026-12-12"
+    },
+    {
+      "s": "netto",
+      "b": "redbull",
+      "ml": 250,
+      "n": 1,
+      "price": 0.99,
+      "was": 1.49,
+      "until": "2026-12-12"
+    },
+    {
       "s": "penny",
       "b": "monster",
       "ml": 500,
       "n": 1,
       "price": 0.88,
       "was": 1.59,
-      "until": "2026-12-06",
-      "r": [
-        "essen"
-      ]
+      "until": "2026-12-12"
     },
     {
-      "s": "penny",
+      "s": "rewe",
       "b": "monster",
       "ml": 500,
-      "n": 10,
-      "price": 8.89,
-      "was": 15.9,
-      "until": "2026-12-06",
+      "n": 1,
+      "price": 0.89,
+      "was": 1.59,
+      "until": "2026-12-12",
       "note": "Vergleichspreis",
+      "sh": "REWE Köln",
       "r": [
-        "essen"
+        "aachen",
+        "bonn",
+        "duesseldorf",
+        "hamburg",
+        "hannover",
+        "koeln"
       ]
     }
   ],
