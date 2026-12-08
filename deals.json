@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generated": "2026-12-07T15:01:14Z",
-  "stand": "2026-12-07",
+  "generated": "2026-12-08T04:13:46Z",
+  "stand": "2026-12-08",
   "regions": [
     {
       "id": "koeln",
@@ -125,12 +125,11 @@
       "price": 0.95,
       "was": 1.59,
       "until": "2026-12-12",
-      "sh": "E center Köln",
+      "sh": "E center Aachen",
       "r": [
         "aachen",
         "dortmund",
-        "duesseldorf",
-        "koeln"
+        "duesseldorf"
       ]
     },
     {
@@ -159,10 +158,11 @@
       "price": 0.95,
       "was": 1.59,
       "until": "2026-12-12",
-      "sh": "Marktkauf Düsseldorf",
+      "sh": "Marktkauf Köln",
       "r": [
         "dortmund",
-        "duesseldorf"
+        "duesseldorf",
+        "koeln"
       ]
     },
     {
