@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generated": "2026-12-08T16:32:08Z",
-  "stand": "2026-12-08",
+  "generated": "2026-12-09T02:28:53Z",
+  "stand": "2026-12-09",
   "regions": [
     {
       "id": "koeln",
@@ -125,11 +125,12 @@
       "price": 0.95,
       "was": 1.59,
       "until": "2026-12-12",
-      "sh": "E center Aachen",
+      "sh": "E center Köln",
       "r": [
         "aachen",
         "dortmund",
-        "duesseldorf"
+        "duesseldorf",
+        "koeln"
       ]
     },
     {
