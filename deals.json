@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generated": "2026-12-10T06:45:27Z",
-  "stand": "2026-12-10",
+  "generated": "2026-12-10T23:58:55Z",
+  "stand": "2026-12-11",
   "regions": [
     {
       "id": "koeln",
@@ -149,14 +149,11 @@
       "price": 0.75,
       "was": 1.59,
       "until": "2026-12-12",
-      "sh": "Lidl Bonn",
+      "sh": "Lidl Aachen",
       "r": [
         "aachen",
-        "bonn",
         "bremen",
         "essen",
-        "hannover",
-        "nuernberg",
         "stuttgart"
       ]
     },
@@ -168,9 +165,9 @@
       "price": 0.95,
       "was": 1.59,
       "until": "2026-12-12",
-      "sh": "Marktkauf Köln",
+      "sh": "Marktkauf Dortmund",
       "r": [
-        "koeln"
+        "dortmund"
       ]
     },
     {
@@ -180,7 +177,10 @@
       "n": 1,
       "price": 0.99,
       "was": 1.59,
-      "until": "2026-12-12"
+      "until": "2026-12-12",
+      "r": [
+        "essen"
+      ]
     },
     {
       "s": "netto",
