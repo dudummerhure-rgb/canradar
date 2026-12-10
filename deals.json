@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generated": "2026-12-09T16:22:40Z",
-  "stand": "2026-12-09",
+  "generated": "2026-12-10T06:45:27Z",
+  "stand": "2026-12-10",
   "regions": [
     {
       "id": "koeln",
@@ -125,12 +125,11 @@
       "price": 0.95,
       "was": 1.59,
       "until": "2026-12-12",
-      "sh": "E center Köln",
+      "sh": "E center Aachen",
       "r": [
         "aachen",
         "dortmund",
-        "duesseldorf",
-        "koeln"
+        "duesseldorf"
       ]
     },
     {
@@ -149,7 +148,17 @@
       "n": 1,
       "price": 0.75,
       "was": 1.59,
-      "until": "2026-12-12"
+      "until": "2026-12-12",
+      "sh": "Lidl Bonn",
+      "r": [
+        "aachen",
+        "bonn",
+        "bremen",
+        "essen",
+        "hannover",
+        "nuernberg",
+        "stuttgart"
+      ]
     },
     {
       "s": "marktkauf",
@@ -161,10 +170,17 @@
       "until": "2026-12-12",
       "sh": "Marktkauf Köln",
       "r": [
-        "dortmund",
-        "duesseldorf",
         "koeln"
       ]
+    },
+    {
+      "s": "mueller",
+      "b": "redbull",
+      "ml": 250,
+      "n": 1,
+      "price": 0.99,
+      "was": 1.59,
+      "until": "2026-12-12"
     },
     {
       "s": "netto",
