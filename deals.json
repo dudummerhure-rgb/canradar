@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generated": "2026-12-10T23:58:55Z",
+  "generated": "2026-12-11T14:49:40Z",
   "stand": "2026-12-11",
   "regions": [
     {
@@ -128,7 +128,6 @@
       "sh": "E center Aachen",
       "r": [
         "aachen",
-        "dortmund",
         "duesseldorf"
       ]
     },
@@ -151,8 +150,6 @@
       "until": "2026-12-12",
       "sh": "Lidl Aachen",
       "r": [
-        "aachen",
-        "bremen",
         "essen",
         "stuttgart"
       ]
