@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generated": "2026-12-12T23:58:36Z",
+  "generated": "2026-12-13T13:04:36Z",
   "stand": "2026-12-13",
   "regions": [
     {
@@ -119,49 +119,19 @@
   "deals": [
     {
       "s": "kaufland",
-      "b": "monster",
-      "ml": 500,
-      "n": 1,
-      "price": 0.88,
-      "was": 1.59,
-      "until": "2026-12-24",
-      "sh": "Kaufland Bonn",
-      "r": [
-        "bonn"
-      ]
-    },
-    {
-      "s": "netto",
-      "b": "monster",
-      "ml": 500,
-      "n": 1,
-      "price": 0.99,
-      "was": 1.59,
-      "until": "2026-12-27",
-      "sh": "Netto Marken-Discount Bonn",
-      "r": [
-        "bonn",
-        "bremen",
-        "dresden",
-        "hannover",
-        "nuernberg"
-      ]
-    },
-    {
-      "s": "netto",
       "b": "redbull",
       "ml": 250,
       "n": 1,
-      "price": 0.99,
+      "price": 0.85,
       "was": 1.49,
       "until": "2026-12-27",
-      "sh": "Netto Marken-Discount Bonn",
+      "note": "Größe je nach Sorte",
+      "sh": "Kaufland Frankfurt",
       "r": [
-        "bonn",
-        "bremen",
-        "dresden",
-        "hannover",
-        "nuernberg"
+        "frankfurt",
+        "muenchen",
+        "nuernberg",
+        "stuttgart"
       ]
     }
   ],
