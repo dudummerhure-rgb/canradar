@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generated": "2026-12-13T13:04:36Z",
-  "stand": "2026-12-13",
+  "generated": "2026-12-14T04:21:29Z",
+  "stand": "2026-12-14",
   "regions": [
     {
       "id": "koeln",
@@ -124,7 +124,7 @@
       "n": 1,
       "price": 0.85,
       "was": 1.49,
-      "until": "2026-12-27",
+      "until": "2026-12-19",
       "note": "Größe je nach Sorte",
       "sh": "Kaufland Frankfurt",
       "r": [
@@ -133,6 +133,50 @@
         "nuernberg",
         "stuttgart"
       ]
+    },
+    {
+      "s": "lidl",
+      "b": "redbull",
+      "ml": 250,
+      "n": 1,
+      "price": 0.99,
+      "was": 1.49,
+      "until": "2026-12-19"
+    },
+    {
+      "s": "mueller",
+      "b": "redbull",
+      "ml": 250,
+      "n": 1,
+      "price": 0.99,
+      "was": 1.59,
+      "until": "2026-12-19",
+      "sh": "Müller Bonn",
+      "r": [
+        "bonn",
+        "bremen",
+        "dresden",
+        "duesseldorf",
+        "hamburg"
+      ]
+    },
+    {
+      "s": "penny",
+      "b": "redbull",
+      "ml": 250,
+      "n": 1,
+      "price": 0.85,
+      "was": 1.49,
+      "until": "2026-12-19"
+    },
+    {
+      "s": "rewe",
+      "b": "redbull",
+      "ml": 250,
+      "n": 1,
+      "price": 0.85,
+      "was": 1.49,
+      "until": "2026-12-19"
     }
   ],
   "empty": {}
