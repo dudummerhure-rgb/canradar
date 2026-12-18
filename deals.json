@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generated": "2026-12-18T16:46:24Z",
+  "generated": "2026-12-18T21:03:32Z",
   "stand": "2026-12-18",
   "regions": [
     {
@@ -118,6 +118,20 @@
   ],
   "deals": [
     {
+      "s": "edeka",
+      "b": "redbull",
+      "ml": 355,
+      "n": 4,
+      "price": 4.76,
+      "was": 5.49,
+      "until": "2026-12-19",
+      "sh": "E center Köln",
+      "r": [
+        "bonn",
+        "koeln"
+      ]
+    },
+    {
       "s": "kaufland",
       "b": "redbull",
       "ml": 250,
@@ -150,18 +164,7 @@
       "n": 1,
       "price": 0.99,
       "was": 1.59,
-      "until": "2026-12-19",
-      "sh": "Müller Bonn",
-      "r": [
-        "berlin",
-        "bonn",
-        "bremen",
-        "dresden",
-        "duesseldorf",
-        "essen",
-        "hamburg",
-        "leipzig"
-      ]
+      "until": "2026-12-19"
     },
     {
       "s": "penny",
