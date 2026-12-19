@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generated": "2026-12-19T20:12:44Z",
-  "stand": "2026-12-19",
+  "generated": "2026-12-19T23:50:32Z",
+  "stand": "2026-12-20",
   "regions": [
     {
       "id": "koeln",
@@ -119,41 +119,46 @@
   "deals": [
     {
       "s": "edeka",
+      "b": "monster",
+      "ml": 500,
+      "n": 1,
+      "price": 0.88,
+      "was": 1.59,
+      "until": "2026-12-24",
+      "sh": "EDEKA München",
+      "r": [
+        "dresden",
+        "hamburg",
+        "leipzig",
+        "muenchen",
+        "nuernberg"
+      ]
+    },
+    {
+      "s": "edeka",
+      "b": "monster",
+      "ml": 500,
+      "n": 1,
+      "price": 0.89,
+      "was": 1.59,
+      "until": "2026-12-24",
+      "sh": "EDEKA Berlin",
+      "r": [
+        "berlin"
+      ]
+    },
+    {
+      "s": "edeka",
       "b": "redbull",
       "ml": 355,
       "n": 4,
       "price": 4.76,
       "was": 5.49,
-      "until": "2026-12-19",
-      "sh": "E center Aachen",
+      "until": "2026-12-24",
+      "sh": "E center Köln",
       "r": [
-        "aachen",
-        "duesseldorf"
+        "koeln"
       ]
-    },
-    {
-      "s": "kaufland",
-      "b": "redbull",
-      "ml": 250,
-      "n": 1,
-      "price": 0.85,
-      "was": 1.49,
-      "until": "2026-12-19",
-      "note": "Größe je nach Sorte",
-      "sh": "Kaufland Stuttgart",
-      "r": [
-        "muenchen",
-        "stuttgart"
-      ]
-    },
-    {
-      "s": "lidl",
-      "b": "redbull",
-      "ml": 250,
-      "n": 1,
-      "price": 0.99,
-      "was": 1.49,
-      "until": "2026-12-19"
     },
     {
       "s": "mueller",
@@ -162,25 +167,14 @@
       "n": 1,
       "price": 0.99,
       "was": 1.59,
-      "until": "2026-12-19"
-    },
-    {
-      "s": "penny",
-      "b": "redbull",
-      "ml": 250,
-      "n": 1,
-      "price": 0.85,
-      "was": 1.49,
-      "until": "2026-12-19"
-    },
-    {
-      "s": "rewe",
-      "b": "redbull",
-      "ml": 250,
-      "n": 1,
-      "price": 0.85,
-      "was": 1.49,
-      "until": "2026-12-19"
+      "until": "2026-12-27",
+      "sh": "Müller Köln",
+      "r": [
+        "bremen",
+        "dortmund",
+        "koeln",
+        "stuttgart"
+      ]
     }
   ],
   "empty": {}
