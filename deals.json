@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generated": "2026-12-19T16:55:35Z",
+  "generated": "2026-12-19T20:12:44Z",
   "stand": "2026-12-19",
   "regions": [
     {
@@ -125,10 +125,10 @@
       "price": 4.76,
       "was": 5.49,
       "until": "2026-12-19",
-      "sh": "EDEKA Bonn",
+      "sh": "E center Aachen",
       "r": [
         "aachen",
-        "bonn"
+        "duesseldorf"
       ]
     },
     {
@@ -140,11 +140,9 @@
       "was": 1.49,
       "until": "2026-12-19",
       "note": "Größe je nach Sorte",
-      "sh": "Kaufland Frankfurt",
+      "sh": "Kaufland Stuttgart",
       "r": [
-        "frankfurt",
         "muenchen",
-        "nuernberg",
         "stuttgart"
       ]
     },
@@ -156,19 +154,6 @@
       "price": 0.99,
       "was": 1.49,
       "until": "2026-12-19"
-    },
-    {
-      "s": "marktkauf",
-      "b": "redbull",
-      "ml": 355,
-      "n": 4,
-      "price": 4.76,
-      "was": 5.49,
-      "until": "2026-12-19",
-      "sh": "Marktkauf Köln",
-      "r": [
-        "koeln"
-      ]
     },
     {
       "s": "mueller",
