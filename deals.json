@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generated": "2026-12-18T21:03:32Z",
-  "stand": "2026-12-18",
+  "generated": "2026-12-19T00:17:15Z",
+  "stand": "2026-12-19",
   "regions": [
     {
       "id": "koeln",
@@ -127,7 +127,9 @@
       "until": "2026-12-19",
       "sh": "E center Köln",
       "r": [
+        "aachen",
         "bonn",
+        "duesseldorf",
         "koeln"
       ]
     },
