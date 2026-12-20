@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generated": "2026-12-19T23:50:32Z",
+  "generated": "2026-12-20T04:42:52Z",
   "stand": "2026-12-20",
   "regions": [
     {
@@ -125,10 +125,28 @@
       "price": 0.88,
       "was": 1.59,
       "until": "2026-12-24",
-      "sh": "EDEKA München",
+      "note": "Vergleichspreis",
+      "sh": "EDEKA Düsseldorf",
+      "r": [
+        "dortmund",
+        "duesseldorf",
+        "frankfurt",
+        "stuttgart"
+      ]
+    },
+    {
+      "s": "edeka",
+      "b": "monster",
+      "ml": 500,
+      "n": 1,
+      "price": 0.88,
+      "was": 1.59,
+      "until": "2026-12-24",
+      "sh": "EDEKA Köln",
       "r": [
         "dresden",
         "hamburg",
+        "koeln",
         "leipzig",
         "muenchen",
         "nuernberg"
@@ -150,30 +168,15 @@
     {
       "s": "edeka",
       "b": "redbull",
-      "ml": 355,
-      "n": 4,
-      "price": 4.76,
-      "was": 5.49,
-      "until": "2026-12-24",
-      "sh": "E center Köln",
-      "r": [
-        "koeln"
-      ]
-    },
-    {
-      "s": "mueller",
-      "b": "redbull",
       "ml": 250,
       "n": 1,
-      "price": 0.99,
-      "was": 1.59,
-      "until": "2026-12-27",
-      "sh": "Müller Köln",
+      "price": 0.79,
+      "was": 1.49,
+      "until": "2026-12-24",
+      "note": "Vergleichspreis",
+      "sh": "E center Düsseldorf",
       "r": [
-        "bremen",
-        "dortmund",
-        "koeln",
-        "stuttgart"
+        "duesseldorf"
       ]
     }
   ],
