@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generated": "2026-12-20T19:56:08Z",
-  "stand": "2026-12-20",
+  "generated": "2026-12-20T23:21:32Z",
+  "stand": "2026-12-21",
   "regions": [
     {
       "id": "koeln",
@@ -161,6 +161,63 @@
       "sh": "E center Berlin",
       "r": [
         "berlin"
+      ]
+    },
+    {
+      "s": "marktkauf",
+      "b": "monster",
+      "ml": 500,
+      "n": 1,
+      "price": 0.88,
+      "was": 1.59,
+      "until": "2026-12-24",
+      "sh": "Marktkauf Hamburg",
+      "r": [
+        "hamburg"
+      ]
+    },
+    {
+      "s": "marktkauf",
+      "b": "monster",
+      "ml": 500,
+      "n": 1,
+      "price": 0.88,
+      "was": 1.59,
+      "until": "2026-12-24",
+      "note": "Vergleichspreis",
+      "sh": "Marktkauf Stuttgart",
+      "r": [
+        "leipzig",
+        "nuernberg",
+        "stuttgart"
+      ]
+    },
+    {
+      "s": "netto",
+      "b": "redbull",
+      "ml": 250,
+      "n": 6,
+      "price": 4.99,
+      "was": 8.94,
+      "until": "2026-12-24"
+    },
+    {
+      "s": "netto",
+      "b": "redbull",
+      "ml": 250,
+      "n": 6,
+      "price": 4.99,
+      "was": 8.94,
+      "until": "2026-12-24",
+      "note": "Vergleichspreis",
+      "sh": "Netto Marken-Discount Berlin",
+      "r": [
+        "berlin",
+        "bremen",
+        "dresden",
+        "hamburg",
+        "hannover",
+        "leipzig"
       ]
     }
   ],
