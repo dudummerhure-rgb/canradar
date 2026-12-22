@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generated": "2026-12-22T11:19:31Z",
+  "generated": "2026-12-22T19:07:57Z",
   "stand": "2026-12-22",
   "regions": [
     {
@@ -125,24 +125,6 @@
       "price": 0.88,
       "was": 1.59,
       "until": "2026-12-24",
-      "sh": "EDEKA Köln",
-      "r": [
-        "dresden",
-        "hamburg",
-        "koeln",
-        "leipzig",
-        "muenchen",
-        "nuernberg"
-      ]
-    },
-    {
-      "s": "edeka",
-      "b": "monster",
-      "ml": 500,
-      "n": 1,
-      "price": 0.88,
-      "was": 1.59,
-      "until": "2026-12-24",
       "note": "Vergleichspreis",
       "sh": "EDEKA Frankfurt",
       "r": [
@@ -155,12 +137,26 @@
       "b": "monster",
       "ml": 500,
       "n": 1,
-      "price": 0.89,
+      "price": 0.88,
       "was": 1.59,
       "until": "2026-12-24",
-      "sh": "EDEKA Berlin",
+      "sh": "EDEKA München",
       "r": [
-        "berlin"
+        "muenchen"
+      ]
+    },
+    {
+      "s": "edeka",
+      "b": "redbull",
+      "ml": 250,
+      "n": 1,
+      "price": 0.79,
+      "was": 1.49,
+      "until": "2026-12-24",
+      "note": "Vergleichspreis",
+      "sh": "E center Düsseldorf",
+      "r": [
+        "duesseldorf"
       ]
     },
     {
@@ -172,25 +168,9 @@
       "was": 1.59,
       "until": "2026-12-24",
       "note": "Vergleichspreis",
-      "sh": "Marktkauf Dortmund",
+      "sh": "Marktkauf Stuttgart",
       "r": [
-        "dortmund",
-        "leipzig",
-        "nuernberg",
         "stuttgart"
-      ]
-    },
-    {
-      "s": "marktkauf",
-      "b": "monster",
-      "ml": 500,
-      "n": 1,
-      "price": 0.88,
-      "was": 1.59,
-      "until": "2026-12-24",
-      "sh": "Marktkauf Hamburg",
-      "r": [
-        "hamburg"
       ]
     },
     {
