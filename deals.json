@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generated": "2026-12-22T19:07:57Z",
-  "stand": "2026-12-22",
+  "generated": "2026-12-22T23:49:18Z",
+  "stand": "2026-12-23",
   "regions": [
     {
       "id": "koeln",
@@ -198,6 +198,23 @@
         "dresden",
         "hamburg",
         "hannover",
+        "leipzig"
+      ]
+    },
+    {
+      "s": "penny",
+      "b": "redbull",
+      "ml": 250,
+      "n": 1,
+      "price": 0.75,
+      "was": 1.49,
+      "until": "2026-12-25",
+      "sh": "Penny Köln",
+      "r": [
+        "berlin",
+        "dresden",
+        "hamburg",
+        "koeln",
         "leipzig"
       ]
     }
