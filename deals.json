@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generated": "2026-12-22T03:48:35Z",
+  "generated": "2026-12-22T11:19:31Z",
   "stand": "2026-12-22",
   "regions": [
     {
@@ -171,9 +171,13 @@
       "price": 0.88,
       "was": 1.59,
       "until": "2026-12-24",
-      "sh": "Marktkauf Hamburg",
+      "note": "Vergleichspreis",
+      "sh": "Marktkauf Dortmund",
       "r": [
-        "hamburg"
+        "dortmund",
+        "leipzig",
+        "nuernberg",
+        "stuttgart"
       ]
     },
     {
@@ -184,12 +188,9 @@
       "price": 0.88,
       "was": 1.59,
       "until": "2026-12-24",
-      "note": "Vergleichspreis",
-      "sh": "Marktkauf Stuttgart",
+      "sh": "Marktkauf Hamburg",
       "r": [
-        "leipzig",
-        "nuernberg",
-        "stuttgart"
+        "hamburg"
       ]
     },
     {
