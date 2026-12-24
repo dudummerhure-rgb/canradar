@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generated": "2026-12-24T07:17:31Z",
+  "generated": "2026-12-24T15:38:46Z",
   "stand": "2026-12-24",
   "regions": [
     {
@@ -142,7 +142,8 @@
       "until": "2026-12-24",
       "sh": "EDEKA München",
       "r": [
-        "muenchen"
+        "muenchen",
+        "nuernberg"
       ]
     },
     {
