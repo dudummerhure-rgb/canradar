@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generated": "2026-12-23T19:54:37Z",
-  "stand": "2026-12-23",
+  "generated": "2026-12-24T00:10:36Z",
+  "stand": "2026-12-24",
   "regions": [
     {
       "id": "koeln",
@@ -142,7 +142,21 @@
       "until": "2026-12-24",
       "sh": "EDEKA München",
       "r": [
+        "leipzig",
         "muenchen"
+      ]
+    },
+    {
+      "s": "edeka",
+      "b": "redbull",
+      "ml": 250,
+      "n": 1,
+      "price": 0.79,
+      "was": 1.49,
+      "until": "2026-12-24",
+      "sh": "EDEKA Berlin",
+      "r": [
+        "berlin"
       ]
     },
     {
