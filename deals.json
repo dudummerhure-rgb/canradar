@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generated": "2026-12-24T00:10:36Z",
+  "generated": "2026-12-24T07:17:31Z",
   "stand": "2026-12-24",
   "regions": [
     {
@@ -142,35 +142,7 @@
       "until": "2026-12-24",
       "sh": "EDEKA München",
       "r": [
-        "leipzig",
         "muenchen"
-      ]
-    },
-    {
-      "s": "edeka",
-      "b": "redbull",
-      "ml": 250,
-      "n": 1,
-      "price": 0.79,
-      "was": 1.49,
-      "until": "2026-12-24",
-      "sh": "EDEKA Berlin",
-      "r": [
-        "berlin"
-      ]
-    },
-    {
-      "s": "edeka",
-      "b": "redbull",
-      "ml": 250,
-      "n": 1,
-      "price": 0.79,
-      "was": 1.49,
-      "until": "2026-12-24",
-      "note": "Vergleichspreis",
-      "sh": "E center Düsseldorf",
-      "r": [
-        "duesseldorf"
       ]
     },
     {
