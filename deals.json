@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generated": "2026-12-24T21:15:23Z",
-  "stand": "2026-12-24",
+  "generated": "2026-12-25T02:23:25Z",
+  "stand": "2026-12-25",
   "regions": [
     {
       "id": "koeln",
@@ -124,90 +124,10 @@
       "n": 1,
       "price": 0.88,
       "was": 1.59,
-      "until": "2026-12-24",
-      "sh": "EDEKA München",
+      "until": "2026-12-26",
+      "sh": "EDEKA Dresden",
       "r": [
-        "dresden",
-        "muenchen",
-        "nuernberg"
-      ]
-    },
-    {
-      "s": "edeka",
-      "b": "monster",
-      "ml": 500,
-      "n": 1,
-      "price": 0.88,
-      "was": 1.59,
-      "until": "2026-12-24",
-      "note": "Vergleichspreis",
-      "sh": "EDEKA Frankfurt",
-      "r": [
-        "frankfurt",
-        "stuttgart"
-      ]
-    },
-    {
-      "s": "marktkauf",
-      "b": "monster",
-      "ml": 500,
-      "n": 1,
-      "price": 0.88,
-      "was": 1.59,
-      "until": "2026-12-24",
-      "note": "Vergleichspreis",
-      "sh": "Marktkauf Stuttgart",
-      "r": [
-        "stuttgart"
-      ]
-    },
-    {
-      "s": "marktkauf",
-      "b": "redbull",
-      "ml": 250,
-      "n": 1,
-      "price": 0.79,
-      "was": 1.49,
-      "until": "2026-12-24",
-      "sh": "Marktkauf Nürnberg",
-      "r": [
-        "nuernberg"
-      ]
-    },
-    {
-      "s": "netto",
-      "b": "redbull",
-      "ml": 250,
-      "n": 6,
-      "price": 4.99,
-      "was": 8.94,
-      "until": "2026-12-24",
-      "sh": "Netto Marken-Discount Bonn",
-      "r": [
-        "aachen",
-        "bonn",
-        "dortmund",
-        "duesseldorf",
-        "essen",
-        "frankfurt",
-        "muenchen",
-        "stuttgart"
-      ]
-    },
-    {
-      "s": "netto",
-      "b": "redbull",
-      "ml": 250,
-      "n": 6,
-      "price": 4.99,
-      "was": 8.94,
-      "until": "2026-12-24",
-      "note": "Vergleichspreis",
-      "sh": "Netto Marken-Discount Hamburg",
-      "r": [
-        "bremen",
-        "hamburg",
-        "leipzig"
+        "dresden"
       ]
     }
   ],
