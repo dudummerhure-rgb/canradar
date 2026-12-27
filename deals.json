@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generated": "2026-12-27T19:36:45Z",
-  "stand": "2026-12-27",
+  "generated": "2026-12-27T23:41:46Z",
+  "stand": "2026-12-28",
   "regions": [
     {
       "id": "koeln",
@@ -116,6 +116,129 @@
       "radius": 30
     }
   ],
-  "deals": [],
+  "deals": [
+    {
+      "s": "edeka",
+      "b": "redbull",
+      "ml": 250,
+      "n": 1,
+      "price": 0.79,
+      "was": 1.49,
+      "until": "2027-01-02",
+      "sh": "EDEKA Frankfurt",
+      "r": [
+        "berlin",
+        "dresden",
+        "frankfurt",
+        "hamburg",
+        "leipzig",
+        "nuernberg",
+        "stuttgart"
+      ]
+    },
+    {
+      "s": "edeka",
+      "b": "redbull",
+      "ml": 330,
+      "n": 1,
+      "price": 0.79,
+      "was": 1.49,
+      "until": "2027-01-02",
+      "sh": "EDEKA München",
+      "r": [
+        "muenchen"
+      ]
+    },
+    {
+      "s": "kaufland",
+      "b": "redbull",
+      "ml": 250,
+      "n": 1,
+      "price": 0.75,
+      "was": 1.49,
+      "until": "2027-01-02",
+      "note": "Größe je nach Sorte"
+    },
+    {
+      "s": "lidl",
+      "b": "redbull",
+      "ml": 250,
+      "n": 12,
+      "price": 10.99,
+      "was": 16.99,
+      "until": "2027-01-02"
+    },
+    {
+      "s": "lidl",
+      "b": "redbull",
+      "ml": 250,
+      "n": 24,
+      "price": 17.99,
+      "was": 29.8,
+      "until": "2027-01-02"
+    },
+    {
+      "s": "marktkauf",
+      "b": "redbull",
+      "ml": 250,
+      "n": 1,
+      "price": 0.79,
+      "was": 1.49,
+      "until": "2027-01-02",
+      "sh": "Marktkauf Stuttgart",
+      "r": [
+        "hamburg",
+        "leipzig",
+        "nuernberg",
+        "stuttgart"
+      ]
+    },
+    {
+      "s": "netto",
+      "b": "monster",
+      "ml": 500,
+      "n": 1,
+      "price": 0.77,
+      "was": 1.59,
+      "until": "2027-01-02",
+      "sh": "Netto Marken-Discount Berlin",
+      "r": [
+        "berlin",
+        "bremen",
+        "dresden",
+        "hamburg",
+        "hannover",
+        "leipzig"
+      ]
+    },
+    {
+      "s": "penny",
+      "b": "monster",
+      "ml": 500,
+      "n": 1,
+      "price": 0.88,
+      "was": 1.59,
+      "until": "2027-01-03"
+    },
+    {
+      "s": "penny",
+      "b": "redbull",
+      "ml": 250,
+      "n": 1,
+      "price": 0.75,
+      "was": 1.49,
+      "until": "2027-01-03"
+    },
+    {
+      "s": "rewe",
+      "b": "redbull",
+      "ml": 250,
+      "n": 1,
+      "price": 0.99,
+      "was": 1.49,
+      "until": "2027-01-02",
+      "note": "Vergleichspreis"
+    }
+  ],
   "empty": {}
 }
