@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generated": "2026-12-28T05:55:57Z",
+  "generated": "2026-12-28T16:14:33Z",
   "stand": "2026-12-28",
   "regions": [
     {
@@ -187,7 +187,6 @@
       "until": "2027-01-02",
       "sh": "Marktkauf Stuttgart",
       "r": [
-        "hamburg",
         "leipzig",
         "nuernberg",
         "stuttgart"
