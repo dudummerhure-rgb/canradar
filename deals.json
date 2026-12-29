@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generated": "2026-12-28T16:14:33Z",
-  "stand": "2026-12-28",
+  "generated": "2026-12-29T00:57:35Z",
+  "stand": "2026-12-29",
   "regions": [
     {
       "id": "koeln",
@@ -124,17 +124,7 @@
       "n": 1,
       "price": 0.79,
       "was": 1.49,
-      "until": "2027-01-02",
-      "sh": "EDEKA Frankfurt",
-      "r": [
-        "berlin",
-        "dresden",
-        "frankfurt",
-        "hamburg",
-        "leipzig",
-        "nuernberg",
-        "stuttgart"
-      ]
+      "until": "2027-01-02"
     },
     {
       "s": "edeka",
@@ -166,7 +156,10 @@
       "n": 12,
       "price": 10.99,
       "was": 16.99,
-      "until": "2027-01-02"
+      "until": "2027-01-02",
+      "r": [
+        "essen"
+      ]
     },
     {
       "s": "lidl",
@@ -175,7 +168,24 @@
       "n": 24,
       "price": 17.99,
       "was": 29.8,
-      "until": "2027-01-02"
+      "until": "2027-01-02",
+      "r": [
+        "essen"
+      ]
+    },
+    {
+      "s": "marktkauf",
+      "b": "redbull",
+      "ml": 250,
+      "n": 1,
+      "price": 0.79,
+      "was": 1.49,
+      "until": "2027-01-02",
+      "note": "Vergleichspreis",
+      "sh": "Marktkauf Dortmund",
+      "r": [
+        "dortmund"
+      ]
     },
     {
       "s": "marktkauf",
