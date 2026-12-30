@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generated": "2026-12-30T11:45:32Z",
+  "generated": "2026-12-30T19:24:00Z",
   "stand": "2026-12-30",
   "regions": [
     {
@@ -162,19 +162,6 @@
       "s": "lidl",
       "b": "redbull",
       "ml": 250,
-      "n": 20,
-      "price": 17.89,
-      "was": 29.8,
-      "until": "2027-01-02",
-      "sh": "Lidl Bremen",
-      "r": [
-        "bremen"
-      ]
-    },
-    {
-      "s": "lidl",
-      "b": "redbull",
-      "ml": 250,
       "n": 24,
       "price": 17.99,
       "was": 29.8,
@@ -191,14 +178,10 @@
       "price": 0.79,
       "was": 1.49,
       "until": "2027-01-02",
-      "sh": "Marktkauf Köln",
+      "sh": "Marktkauf Dortmund",
       "r": [
         "dortmund",
-        "duesseldorf",
-        "hamburg",
-        "koeln",
         "leipzig",
-        "nuernberg",
         "stuttgart"
       ]
     },
