@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generated": "2026-12-30T03:26:42Z",
+  "generated": "2026-12-30T11:45:32Z",
   "stand": "2026-12-30",
   "regions": [
     {
@@ -166,10 +166,9 @@
       "price": 17.89,
       "was": 29.8,
       "until": "2027-01-02",
-      "sh": "Lidl Stuttgart",
+      "sh": "Lidl Bremen",
       "r": [
-        "bremen",
-        "stuttgart"
+        "bremen"
       ]
     },
     {
@@ -192,9 +191,12 @@
       "price": 0.79,
       "was": 1.49,
       "until": "2027-01-02",
-      "sh": "Marktkauf Dortmund",
+      "sh": "Marktkauf Köln",
       "r": [
         "dortmund",
+        "duesseldorf",
+        "hamburg",
+        "koeln",
         "leipzig",
         "nuernberg",
         "stuttgart"
