@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generated": "2026-12-29T22:41:23Z",
-  "stand": "2026-12-29",
+  "generated": "2026-12-30T03:26:42Z",
+  "stand": "2026-12-30",
   "regions": [
     {
       "id": "koeln",
@@ -166,10 +166,10 @@
       "price": 17.89,
       "was": 29.8,
       "until": "2027-01-02",
-      "sh": "Lidl Bremen",
+      "sh": "Lidl Stuttgart",
       "r": [
         "bremen",
-        "hannover"
+        "stuttgart"
       ]
     },
     {
@@ -195,7 +195,6 @@
       "sh": "Marktkauf Dortmund",
       "r": [
         "dortmund",
-        "hamburg",
         "leipzig",
         "nuernberg",
         "stuttgart"
@@ -209,12 +208,10 @@
       "price": 0.77,
       "was": 1.59,
       "until": "2027-01-02",
-      "sh": "Netto Marken-Discount Berlin",
+      "sh": "Netto Marken-Discount Bremen",
       "r": [
-        "berlin",
         "bremen",
         "dresden",
-        "hamburg",
         "hannover",
         "leipzig"
       ]
