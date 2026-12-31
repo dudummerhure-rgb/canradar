@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generated": "2026-12-30T19:24:00Z",
-  "stand": "2026-12-30",
+  "generated": "2026-12-31T00:59:58Z",
+  "stand": "2026-12-31",
   "regions": [
     {
       "id": "koeln",
@@ -178,9 +178,22 @@
       "price": 0.79,
       "was": 1.49,
       "until": "2027-01-02",
+      "note": "Vergleichspreis",
       "sh": "Marktkauf Dortmund",
       "r": [
-        "dortmund",
+        "dortmund"
+      ]
+    },
+    {
+      "s": "marktkauf",
+      "b": "redbull",
+      "ml": 250,
+      "n": 1,
+      "price": 0.79,
+      "was": 1.49,
+      "until": "2027-01-02",
+      "sh": "Marktkauf Stuttgart",
+      "r": [
         "leipzig",
         "stuttgart"
       ]
@@ -208,7 +221,18 @@
       "n": 1,
       "price": 0.88,
       "was": 1.59,
-      "until": "2027-01-03"
+      "until": "2027-01-03",
+      "sh": "Penny Bonn",
+      "r": [
+        "aachen",
+        "bonn",
+        "bremen",
+        "dortmund",
+        "essen",
+        "hannover",
+        "nuernberg",
+        "stuttgart"
+      ]
     },
     {
       "s": "penny",
