@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generated": "2026-12-31T22:37:18Z",
-  "stand": "2026-12-31",
+  "generated": "2027-01-01T03:43:29Z",
+  "stand": "2027-01-01",
   "regions": [
     {
       "id": "koeln",
@@ -118,6 +118,19 @@
   ],
   "deals": [
     {
+      "s": "aldi",
+      "b": "redbull",
+      "ml": 250,
+      "n": 5,
+      "price": 4.49,
+      "was": 7.45,
+      "until": "2027-01-02",
+      "sh": "ALDI Nord Hannover",
+      "r": [
+        "hannover"
+      ]
+    },
+    {
       "s": "edeka",
       "b": "redbull",
       "ml": 250,
@@ -178,10 +191,13 @@
       "price": 0.79,
       "was": 1.49,
       "until": "2027-01-02",
-      "sh": "Marktkauf Dortmund",
+      "sh": "Marktkauf Köln",
       "r": [
         "dortmund",
+        "duesseldorf",
+        "koeln",
         "leipzig",
+        "nuernberg",
         "stuttgart"
       ]
     },
@@ -192,17 +208,7 @@
       "n": 1,
       "price": 0.77,
       "was": 1.59,
-      "until": "2027-01-02",
-      "sh": "Netto Marken-Discount Düsseldorf",
-      "r": [
-        "bremen",
-        "dresden",
-        "duesseldorf",
-        "hannover",
-        "leipzig",
-        "nuernberg",
-        "stuttgart"
-      ]
+      "until": "2027-01-02"
     },
     {
       "s": "penny",
@@ -214,12 +220,8 @@
       "until": "2027-01-03",
       "sh": "Penny Bonn",
       "r": [
-        "aachen",
-        "bonn",
         "bremen",
-        "dortmund",
-        "essen",
-        "hannover"
+        "essen"
       ]
     },
     {
