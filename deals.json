@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generated": "2027-01-01T03:43:29Z",
+  "generated": "2027-01-01T12:32:08Z",
   "stand": "2027-01-01",
   "regions": [
     {
@@ -140,19 +140,6 @@
       "until": "2027-01-02"
     },
     {
-      "s": "edeka",
-      "b": "redbull",
-      "ml": 330,
-      "n": 1,
-      "price": 0.79,
-      "was": 1.49,
-      "until": "2027-01-02",
-      "sh": "EDEKA München",
-      "r": [
-        "muenchen"
-      ]
-    },
-    {
       "s": "kaufland",
       "b": "redbull",
       "ml": 250,
@@ -220,7 +207,6 @@
       "until": "2027-01-03",
       "sh": "Penny Bonn",
       "r": [
-        "bremen",
         "essen"
       ]
     },
