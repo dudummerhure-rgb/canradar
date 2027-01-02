@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generated": "2027-01-02T16:08:01Z",
+  "generated": "2027-01-02T20:43:28Z",
   "stand": "2027-01-02",
   "regions": [
     {
@@ -147,7 +147,10 @@
       "price": 0.75,
       "was": 1.49,
       "until": "2027-01-02",
-      "note": "Größe je nach Sorte"
+      "note": "Größe je nach Sorte",
+      "r": [
+        "essen"
+      ]
     },
     {
       "s": "lidl",
@@ -184,6 +187,7 @@
       "sh": "Marktkauf Köln",
       "r": [
         "dortmund",
+        "duesseldorf",
         "hamburg",
         "koeln",
         "leipzig",
@@ -201,14 +205,7 @@
       "until": "2027-01-02",
       "sh": "Netto Marken-Discount Düsseldorf",
       "r": [
-        "bremen",
-        "duesseldorf",
-        "essen",
-        "hamburg",
-        "hannover",
-        "muenchen",
-        "nuernberg",
-        "stuttgart"
+        "essen"
       ]
     },
     {
@@ -221,7 +218,14 @@
       "until": "2027-01-03",
       "sh": "Penny Bonn",
       "r": [
-        "essen"
+        "aachen",
+        "berlin",
+        "bonn",
+        "essen",
+        "hannover",
+        "leipzig",
+        "nuernberg",
+        "stuttgart"
       ]
     },
     {
