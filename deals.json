@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generated": "2027-01-02T09:00:15Z",
+  "generated": "2027-01-02T16:08:01Z",
   "stand": "2027-01-02",
   "regions": [
     {
@@ -127,6 +127,19 @@
       "until": "2027-01-02"
     },
     {
+      "s": "edeka",
+      "b": "redbull",
+      "ml": 330,
+      "n": 1,
+      "price": 0.79,
+      "was": 1.49,
+      "until": "2027-01-02",
+      "sh": "EDEKA München",
+      "r": [
+        "muenchen"
+      ]
+    },
+    {
       "s": "kaufland",
       "b": "redbull",
       "ml": 250,
@@ -143,20 +156,9 @@
       "n": 12,
       "price": 10.99,
       "was": 16.99,
-      "until": "2027-01-02"
-    },
-    {
-      "s": "lidl",
-      "b": "redbull",
-      "ml": 250,
-      "n": 20,
-      "price": 17.89,
-      "was": 29.8,
       "until": "2027-01-02",
-      "sh": "Lidl Stuttgart",
       "r": [
-        "leipzig",
-        "stuttgart"
+        "essen"
       ]
     },
     {
@@ -182,7 +184,6 @@
       "sh": "Marktkauf Köln",
       "r": [
         "dortmund",
-        "duesseldorf",
         "hamburg",
         "koeln",
         "leipzig",
